@@ -1,0 +1,23 @@
+{
+  "name": "the-world-is-lying",
+  "version": "0.3.0",
+  "private": true,
+  "description": "THE WORLD IS LYING – Version 0.3 „The World Gets Crazier“: Ein Cartoon-Plattformer über eine Welt, die ihre eigenen Regeln austrickst.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --config game/vite.config.js",
+    "build": "vite build --config game/vite.config.js",
+    "preview": "vite preview --config game/vite.config.js",
+    "start": "vite --config game/vite.config.js --open"
+  },
+  "dependencies": {
+    "@fontsource/fredoka": "^5.2.6",
+    "@fontsource/nunito": "^5.2.6",
+    "phaser": "^3.90.0"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.53.0",
+    "vite": "^6.3.5",
+    "vite-plugin-singlefile": "^2.2.0"
+  }
+}
